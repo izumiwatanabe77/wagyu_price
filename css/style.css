@@ -21,6 +21,12 @@ p {
   padding: 0 20px;
 }
 
+.row {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  row-gap: 30px;
+}
+
 .result {
   padding: 60px 20px 20px;
 }
